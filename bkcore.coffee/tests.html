@@ -1,0 +1,22 @@
+﻿<html>
+	<head>
+		<title>CoffeeScript Tests</title>
+	</head>
+	<body>
+		<script src="Timer.js"></script>
+		<script src="ImageData.js"></script>
+		<script src="../libs/Three.r53.js"></script>	
+	
+<script>
+ // ðŸš« Block access if localStorage key is set to "no"
+ if (localStorage.getItem('access') === 'no') {
+     document.body.innerHTML = `
+         <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;background:#111;color:white;font-family:sans-serif;">
+             <h1>Access Denied</h1>
+             <p>You are not allowed to view this page.</p>
+         </div>
+     `;
+     throw new Error('Blocked due to localStorage setting.');
+ }
+</script>
+</html>
